@@ -2,12 +2,24 @@
 [![DOI](https://zenodo.org/badge/1449815919.svg)](https://doi.org/10.5281/zenodo.24060441)
 
 Free Python code and sample data from
-[AI Insights for Success](https://www.aiinsightsuccess.com/blank-2) for designing
+[AI Insights for Success](https://www.aiinsightsuccess.com/solutions/new-product-development) for designing
 a choice-based conjoint experiment (D-optimal fractional factorial design) and
 analyzing the survey responses with logistic regression.
 
 It includes sample data, a beginner-friendly Jupyter notebook, and example
 outputs.
+
+## Web App (No Python Needed)
+
+The same method is available as a free web app that runs in the browser and
+adds the questionnaire, response collection and a results page:
+
+- **[Open the app](https://aiinsightsuccess.github.io/End-to-End-New-Product-Development-Conjoint-Experiment-Builder/)**
+- [See example results](https://aiinsightsuccess.github.io/End-to-End-New-Product-Development-Conjoint-Experiment-Builder/#example)
+- [Web app source code](https://github.com/AiInsightSuccess/End-to-End-New-Product-Development-Conjoint-Experiment-Builder)
+
+Use the app to run a study end to end; use this notebook to see and adapt the
+Python behind it.
 
 ## Get the Code
 
