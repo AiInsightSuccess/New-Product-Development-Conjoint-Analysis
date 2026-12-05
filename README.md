@@ -19,7 +19,8 @@ adds the questionnaire, response collection and a results page:
 - [Web app source code](https://github.com/AiInsightSuccess/End-to-End-New-Product-Development-Conjoint-Experiment-Builder)
 
 Use the app to run a study end to end; use this notebook to see and adapt the
-Python behind it.
+Python behind it. The app's built-in example uses the same sample data as this
+folder, so both show the same results.
 
 ## Get the Code
 
@@ -47,7 +48,8 @@ Useful links:
 - `Feature_specs.csv`: sample feature names, feature types, level counts, and
   optional min/max values.
 - `Feature_template.csv`: sample levels for each feature.
-- `Survey_response.csv`: sample participant responses in wide format.
+- `Survey_response.csv`: sample participant responses in wide format (simulated:
+  200 made-up respondents with realistic preferences, not real people).
 - `requirements.txt`: Python packages used by the notebook.
 - `fractional_factorial_design.csv`, `levels_used.csv`: example design files
   created by the notebook.

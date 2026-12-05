@@ -13,7 +13,7 @@ CSV files, and example output files.
 
 Download the ZIP file:
 
-`website_download_package.zip`
+`New-Product-Development-Conjoint-Analysis-main.zip`
 
 After downloading, unzip the file before opening the notebook.
 
@@ -35,7 +35,7 @@ pip install -r requirements.txt
 
 ### How to Run the Notebook
 
-1. Download and unzip `website_download_package.zip`.
+1. Download and unzip `New-Product-Development-Conjoint-Analysis-main.zip`.
 2. Install Anaconda if Python/Jupyter Notebook is not already installed.
 3. Open Anaconda Navigator.
 4. Click **Launch** under Jupyter Notebook.
